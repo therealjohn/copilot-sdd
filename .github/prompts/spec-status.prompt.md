@@ -31,4 +31,5 @@ Present a clear status report showing:
 2. Current active spec (highlighted)
 3. Phase completion status for each spec
 4. Task progress percentage if applicable
-5. Recommended next action for active spec
+5. Current App Stack architecture
+6. Recommended next action for active spec
