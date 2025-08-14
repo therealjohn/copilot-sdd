@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "sdd-prompts": {
+      "command": "node",
+      "args": ["./mcp-server/server.js"],
+      "cwd": ".",
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}

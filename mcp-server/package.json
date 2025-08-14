@@ -1,0 +1,29 @@
+{
+  "name": "sdd-prompts-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server exposing Spec-Driven Development prompts for GitHub Copilot Chat",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "sdd-prompts-server": "./server.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --inspect server.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "mcp",
+    "prompts",
+    "spec-driven-development",
+    "github-copilot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
