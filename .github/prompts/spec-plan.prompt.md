@@ -28,7 +28,7 @@ tools: ['runCommands', 'editFiles']
    - API design
    - Security considerations
    - Performance considerations
-   - Deployment architecture
+   - Deployment architecture for App Stack in the current spec file using Azure, following AZD best practices
    - Technical risks and mitigations
 8. Use ASCII art or mermaid diagrams where helpful
 
